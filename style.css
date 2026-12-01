@@ -316,3 +316,37 @@ html.dark-mode .press-quote {
 html.dark-mode footer {
     border-top-color: rgba(237, 234, 226, 0.15);
 }
+
+/* Room Video Embed */
+.room-video-wrap {
+    margin-top: 1.25rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid rgba(188, 108, 37, 0.2);
+}
+
+.room-video-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    color: var(--sage);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.65rem;
+}
+
+.video-responsive {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    border: 1px solid rgba(188, 108, 37, 0.35);
+    background-color: #000;
+}
+
+.video-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
